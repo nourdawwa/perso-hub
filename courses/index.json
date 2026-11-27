@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "courses": [
+    { "id": "verben-dativ-akkusativ", "file": "courses/verben-dativ-akkusativ.json" },
+    { "id": "praepositionen-dat-akk", "file": "courses/praepositionen-dat-akk.json" },
+    { "id": "substantive-artikel", "file": "courses/substantive-artikel.json" },
+    { "id": "verben-mit-praepositionen", "file": "courses/verben-mit-praepositionen.json" },
+    { "id": "wortschatz-grammatik-b2-komplett", "file": "courses/wortschatz-grammatik-b2-komplett.json" },
+    { "id": "anatomie-klinik-b2-c1", "file": "courses/anatomie-klinik-b2-c1.json" }
+  ]
+}

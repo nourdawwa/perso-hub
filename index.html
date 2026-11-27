@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>German Hub — learn German from your books</title>
+  <meta name="description" content="Interactive courses built from German learning books: verb tables, flashcards, drills and quizzes. Progress saves in your browser." />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/fonts.css" />
+  <!-- asset paths are relative on purpose: the app runs at any mount path
+       (site root, /german-hub/ inside the study hub, …) -->
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    // theme bootstrap: runs before first paint. Key "theme" matches the
+    // previous next-themes build, so an existing choice carries over.
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        document.documentElement.classList.toggle('dark', t !== 'light');
+      } catch (e) { /* private mode: stay dark */ }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#gh-main">Skip to content</a>
+
+  <header class="gh-header" id="gh-header"></header>
+
+  <main class="gh-main" id="gh-main" aria-live="polite"></main>
+
+  <footer class="gh-footer" id="gh-footer">
+    <div class="gh-shell gh-footer-row">
+      <span>German Hub</span>
+      <span id="gh-footer-note"></span>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
